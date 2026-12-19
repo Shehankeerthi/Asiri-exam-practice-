@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#d71920">
+<meta name="description" content="Driving exam practice from Asiri Driving School, Walasmulla. Road sign and road rule questions in Sinhala with instant answers.">
+<link rel="icon" type="image/jpeg" href="images/logo.jpg">
+<title>Exam practice – Asiri Driving School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;700&family=Poppins:ital,wght@0,400;0,500;0,600;1,700;1,800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html"><img src="images/logo.jpg" alt="Asiri Driving School logo"><span><b>A</b>SIRI</span></a>
+  <button class="lang" id="lang" type="button" aria-label="Change language">සිංහල</button>
+</div></header>
+
+<main><section class="examsec"><div class="wrap">
+  <h2 data-si="ඔබේ විභාගයට සූදානම් වන්න">Get ready for your exam</h2>
+  <p class="sub" data-si="මාර්ග සංඥා සහ මාර්ග නීති ප්‍රශ්නවලට පිළිතුරු දී ඔබේ ලකුණු බලන්න.">Answer road sign and road rule questions and check your score.</p>
+  <div id="quiz" class="quiz" aria-live="polite"></div>
+  <details class="pages"><summary data-si="මුල් ප්‍රශ්න පිටු බලන්න">See the original question pages</summary><div id="bank" class="bank"></div></details>
+</div></section></main>
+
+<footer><div class="wrap">
+  <p>© <span id="y">2026</span> <span data-si="ආසිරි රියදුරු පාසල, වලස්මුල්ල">Asiri Driving School, Walasmulla</span></p>
+  <p>Designed &amp; developed by Nobody Creations</p>
+</div></footer>
+
+<script src="quiz-data.js"></script>
+<script src="paper-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
